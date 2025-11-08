@@ -1,1 +1,0 @@
-Collections of quick fixes on known issues
