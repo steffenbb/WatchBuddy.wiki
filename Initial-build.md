@@ -1,1 +1,0 @@
-Initial build will import 1.3m rows into the database, so expect this to take some time, frontend will be created and waiting for the backend in this time. Don't panic! 
